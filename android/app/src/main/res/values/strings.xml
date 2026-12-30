@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">آتش‌بار - بازی موشکی و پهپادی</string>
+    <string name="title_activity_main">آتش‌بار - بازی موشکی و پهپادی</string>
+    <string name="package_name">com.sosmar14656.tacticalmissiledrone</string>
+    <string name="custom_url_scheme">com.sosmar14656.tacticalmissiledrone</string>
+</resources>
